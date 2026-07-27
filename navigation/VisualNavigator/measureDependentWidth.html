@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the measureDependentWidth property from the VisualNavigator class, for the Dart programming language.">
+  <title>measureDependentWidth property - VisualNavigator class - navigation library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../navigation/navigation-library.html">navigation.dart</a></li>
+    <li><a href="../../navigation/VisualNavigator-class.html">VisualNavigator</a></li>
+    <li class="self-crumb">measureDependentWidth property</li>
+  </ol>
+  <div class="self-name">measureDependentWidth</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="navigation&#47;VisualNavigator-class-sidebar.html"
+    data-below-sidebar="">
+    <div>
+<h1><span class="kind-property">measureDependentWidth</span> property 
+</h1></div>
+
+
+        
+  <section id="getter">
+
+    <section class="multi-line-signature">
+      
+      <span class="returntype">Map<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../mapview/MapMeasure-class.html">MapMeasure</a></span>, <span class="type-parameter">double</span>&gt;</span></span>
+      <span class="name ">measureDependentWidth</span>
+      
+
+    </section>
+
+    
+<section class="desc markdown">
+  <p>The <code>measureDependentWidth</code> that defines the route and maneuver arrows width.
+It is a dictionary that has keys that are <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>s and values
+that are width in pixels at this <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>s.
+This route and maneuver arrows width is multiplied by a pixel_scale <a href="../../mapview/MapViewBase/pixelScale.html">MapViewBase.pixelScale</a>
+before being rendered. The maneuver arrow width is additionally multiplied by a factor configurable with
+<a href="../../navigation/VisualNavigator/maneuverArrowWidthFactor.html">VisualNavigator.maneuverArrowWidthFactor</a>; which by default equals one.
+The function defined by a dictionary is linearly interpolated between each successive pair of data points.
+For keys below the lowest <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>, its corresponding value width is used.
+For keys above the highest <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>, its corresponding value width is used.
+Only <a href="../../mapview/MapMeasure-class.html">MapMeasure</a> of <code>sdk.mapview.MapMeasure.Kind.ZOOM_LEVEL</code> type are supported.
+<a href="../../mapview/MapMeasure-class.html">MapMeasure</a> of other unsupported types will be ignored.
+<code>measureDependentWidth</code> with a single entry is equivalent to use of the constant width
+value of this single entry for all <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>s.
+Empty <code>measureDependentWidth</code> is ignored and existing dictionary of width is maintained.
+The width values should be positive. Dictionary entries with width values less than or equal to 0 are ignored.
+If route and maneuver arrows were not configured with this property,
+then <code>measureDependentWidth</code> contains predefined values chosen to be optimal for different route classes.</p>
+<p>Note: This is a beta release of this feature, so there could be a few bugs and unexpected
+behavior. Related APIs may change for new releases without a deprecation process.
+Gets the <a href="../../mapview/MapMeasure-class.html">MapMeasure</a> dependent polyline and maneuver arrow width in pixels.</p>
+</section>
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">Map&lt;MapMeasure, double&gt; get measureDependentWidth;</code></pre>
+</section>
+
+  </section>
+
+
+        
+  <section id="setter">
+
+    <section class="multi-line-signature">
+      
+      <span class="returntype">void</span>
+      <span class="name ">measureDependentWidth=</span><span class="signature">(<wbr><span class="parameter" id="measureDependentWidth=-param-value"><span class="type-annotation">Map<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../mapview/MapMeasure-class.html">MapMeasure</a></span>, <span class="type-parameter">double</span>&gt;</span></span> <span class="parameter-name">value</span></span>)</span>
+      
+
+    </section>
+
+    
+<section class="desc markdown">
+  <p>The <code>measureDependentWidth</code> that defines the route and maneuver arrows width.
+It is a dictionary that has keys that are <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>s and values
+that are width in pixels at this <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>s.
+This route and maneuver arrows width is multiplied by a pixel_scale <a href="../../mapview/MapViewBase/pixelScale.html">MapViewBase.pixelScale</a>
+before being rendered. The maneuver arrow width is additionally multiplied by a factor configurable with
+<a href="../../navigation/VisualNavigator/maneuverArrowWidthFactor.html">VisualNavigator.maneuverArrowWidthFactor</a>; which by default equals one.
+The function defined by a dictionary is linearly interpolated between each successive pair of data points.
+For keys below the lowest <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>, its corresponding value width is used.
+For keys above the highest <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>, its corresponding value width is used.
+Only <a href="../../mapview/MapMeasure-class.html">MapMeasure</a> of <code>sdk.mapview.MapMeasure.Kind.ZOOM_LEVEL</code> type are supported.
+<a href="../../mapview/MapMeasure-class.html">MapMeasure</a> of other unsupported types will be ignored.
+<code>measureDependentWidth</code> with a single entry is equivalent to use of the constant width
+value of this single entry for all <a href="../../mapview/MapMeasure-class.html">MapMeasure</a>s.
+Empty <code>measureDependentWidth</code> is ignored and existing dictionary of width is maintained.
+The width values should be positive. Dictionary entries with width values less than or equal to 0 are ignored.
+If route and maneuver arrows were not configured with this property,
+then <code>measureDependentWidth</code> contains predefined values chosen to be optimal for different route classes.</p>
+<p>Note: This is a beta release of this feature, so there could be a few bugs and unexpected
+behavior. Related APIs may change for new releases without a deprecation process.
+Sets the <a href="../../mapview/MapMeasure-class.html">MapMeasure</a> dependent route and maneuver arrows width in pixels.</p>
+</section>
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">set measureDependentWidth(Map&lt;MapMeasure, double&gt; value);</code></pre>
+</section>
+
+  </section>
+
+</div> <!-- /.main-content -->
+
+<div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+  <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../navigation/navigation-library.html">navigation</a></li>
+    <li><a href="../../navigation/VisualNavigator-class.html">VisualNavigator</a></li>
+    <li class="self-crumb">measureDependentWidth property</li>
+</ol>
+
+
+  <h5>VisualNavigator class</h5>
+  <div id="dartdoc-sidebar-left-content"></div>
+</div><!--/.sidebar-offcanvas-->
+
+<div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+</div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.27.0
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+
